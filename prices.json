@@ -1,73 +1,73 @@
 {
-  "updated": "2026-12-23T14:41:15Z",
+  "updated": "2026-12-23T20:13:54Z",
   "prices": {
     "BTCUSDT": {
-      "price": 46308.3906,
-      "change": -1675.1289,
-      "change_pct": -3.49
+      "price": 47042.1484,
+      "change": -941.3711,
+      "change_pct": -1.96
     },
     "ETHUSDT": {
-      "price": 1487.34,
-      "change": -57.6703,
-      "change_pct": -3.73
+      "price": 1514.95,
+      "change": -30.0603,
+      "change_pct": -1.95
     },
     "ORBS": {
-      "price": 0.0054,
-      "change": -0.0002,
-      "change_pct": -3.59
-    },
-    "GOLD": {
-      "price": 3598.8,
-      "change": -8.5,
-      "change_pct": -0.24
+      "price": 0.0055,
+      "change": -0.0001,
+      "change_pct": -1.79
     },
     "XAGUSD": {
-      "price": 41.005,
-      "change": 0.028,
-      "change_pct": 0.07
+      "price": 41.895,
+      "change": 0.918,
+      "change_pct": 2.24
     },
     "IAG": {
-      "price": 17.02,
+      "price": 17.405,
       "change": 0.0,
       "change_pct": 0.0
     },
     "IMG": {
-      "price": 24.47,
+      "price": 25.0,
       "change": 0.0,
       "change_pct": 0.0
     },
     "UKOIL": {
-      "price": 88.34,
-      "change": -5.56,
-      "change_pct": -5.92
+      "price": 88.51,
+      "change": -5.39,
+      "change_pct": -5.74
     },
     "WLDUSDT": {
-      "price": 0.2427,
-      "change": -0.0067,
-      "change_pct": -2.69
+      "price": 0.2546,
+      "change": 0.0052,
+      "change_pct": 2.09
     },
     "SAP": {
-      "price": 203.23,
+      "price": 202.795,
       "change": 0.0,
       "change_pct": 0.0
     },
     "NEM": {
-      "price": 106.89,
+      "price": 107.465,
       "change": 0.0,
       "change_pct": 0.0
     },
     "ABX": {
-      "price": 50.55,
+      "price": 50.84,
       "change": 0.0,
       "change_pct": 0.0
     },
     "GDX": {
-      "price": 76.29,
+      "price": 77.08,
       "change": 0.0,
       "change_pct": 0.0
     },
     "CCJ": {
-      "price": 67.41,
+      "price": 67.97,
+      "change": 0.0,
+      "change_pct": 0.0
+    },
+    "UEC": {
+      "price": 5.785,
       "change": 0.0,
       "change_pct": 0.0
     }
