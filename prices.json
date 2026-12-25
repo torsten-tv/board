@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-25T00:33:46Z",
+  "updated": "2026-12-25T14:33:46Z",
   "prices": {
     "BTCUSDT": {
-      "price": 49264.8008,
-      "change": 0.0,
-      "change_pct": 0.0
+      "price": 49636.3008,
+      "change": 448.8047,
+      "change_pct": 0.91
     },
     "ETHUSDT": {
-      "price": 1560.71,
-      "change": 0.0,
-      "change_pct": 0.0
+      "price": 1586.58,
+      "change": 26.5842,
+      "change_pct": 1.7
     },
     "ORBS": {
-      "price": 0.0055,
-      "change": 0.0,
-      "change_pct": 0.0
+      "price": 0.0056,
+      "change": 0.0001,
+      "change_pct": 1.81
     },
     "GOLD": {
       "price": 3646.7,
@@ -22,9 +22,9 @@
       "change_pct": 0.78
     },
     "XAGUSD": {
-      "price": 42.753,
-      "change": 1.292,
-      "change_pct": 3.12
+      "price": 42.424,
+      "change": 0.963,
+      "change_pct": 2.32
     },
     "IAG": {
       "price": 17.47,
@@ -37,14 +37,14 @@
       "change_pct": 0.28
     },
     "UKOIL": {
-      "price": 88.22,
-      "change": -2.43,
-      "change_pct": -2.68
+      "price": 90.8,
+      "change": 0.15,
+      "change_pct": 0.17
     },
     "WLDUSDT": {
-      "price": 0.2588,
-      "change": 0.0,
-      "change_pct": 0.0
+      "price": 0.26,
+      "change": -0.0022,
+      "change_pct": -0.84
     },
     "SAP": {
       "price": 205.03,
