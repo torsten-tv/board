@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-24T20:16:52Z",
+  "updated": "2026-12-25T00:33:46Z",
   "prices": {
     "BTCUSDT": {
-      "price": 48197.2617,
-      "change": 1198.4766,
-      "change_pct": 2.55
+      "price": 49264.8008,
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "ETHUSDT": {
-      "price": 1529.05,
-      "change": 4.9379,
-      "change_pct": 0.32
+      "price": 1560.71,
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "ORBS": {
       "price": 0.0055,
-      "change": 0.0001,
-      "change_pct": 1.84
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "GOLD": {
       "price": 3646.7,
@@ -42,9 +42,9 @@
       "change_pct": -2.68
     },
     "WLDUSDT": {
-      "price": 0.2576,
-      "change": -0.0004,
-      "change_pct": -0.16
+      "price": 0.2588,
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "SAP": {
       "price": 205.03,
@@ -60,6 +60,11 @@
       "price": 51.23,
       "change": 0.37,
       "change_pct": 0.73
+    },
+    "GDX": {
+      "price": 77.72,
+      "change": 0.54,
+      "change_pct": 0.7
     },
     "CCJ": {
       "price": 67.65,
