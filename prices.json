@@ -1,35 +1,35 @@
 {
-  "updated": "2026-12-29T21:56:01Z",
+  "updated": "2026-12-30T02:30:30Z",
   "prices": {
     "BTCUSDT": {
-      "price": 48061.1016,
-      "change": -903.9297,
-      "change_pct": -1.85
+      "price": 48364.5898,
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "ETHUSDT": {
-      "price": 1538.66,
-      "change": -34.2296,
-      "change_pct": -2.18
+      "price": 1547.11,
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "ORBS": {
       "price": 0.0054,
-      "change": -0.0003,
-      "change_pct": -5.27
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "GOLD": {
-      "price": 3557.1001,
-      "change": -46.0,
-      "change_pct": -1.28
+      "price": 3560.1001,
+      "change": -43.0,
+      "change_pct": -1.19
     },
     "XAGUSD": {
-      "price": 41.385,
-      "change": -0.168,
-      "change_pct": -0.4
+      "price": 41.29,
+      "change": -0.263,
+      "change_pct": -0.63
     },
     "IAG": {
-      "price": 16.75,
-      "change": -0.33,
-      "change_pct": -1.93
+      "price": 17.08,
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "IMG": {
       "price": 24.14,
@@ -37,24 +37,24 @@
       "change_pct": -3.75
     },
     "UKOIL": {
-      "price": 86.89,
-      "change": -3.26,
-      "change_pct": -3.62
+      "price": 86.33,
+      "change": -3.82,
+      "change_pct": -4.24
     },
     "WLDUSDT": {
-      "price": 0.2376,
-      "change": -0.0085,
-      "change_pct": -3.45
+      "price": 0.2388,
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "SAP": {
-      "price": 206.49,
-      "change": 1.69,
-      "change_pct": 0.83
+      "price": 204.8,
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "NEM": {
-      "price": 106.37,
-      "change": -1.61,
-      "change_pct": -1.49
+      "price": 107.98,
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "ABX": {
       "price": 50.44,
@@ -62,19 +62,19 @@
       "change_pct": -1.54
     },
     "GDX": {
-      "price": 75.25,
-      "change": -1.41,
-      "change_pct": -1.84
+      "price": 76.66,
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "CCJ": {
-      "price": 66.29,
-      "change": -0.79,
-      "change_pct": -1.18
+      "price": 67.08,
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "UEC": {
-      "price": 5.77,
-      "change": -0.2,
-      "change_pct": -3.35
+      "price": 5.97,
+      "change": 0.0,
+      "change_pct": 0.0
     }
   }
 }
