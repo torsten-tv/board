@@ -1,65 +1,65 @@
 {
-  "updated": "2026-12-31T01:43:17Z",
+  "updated": "2026-12-31T15:06:32Z",
   "prices": {
     "BTCUSDT": {
-      "price": 50739.2383,
-      "change": 0.0,
-      "change_pct": 0.0
+      "price": 50675.5586,
+      "change": 737.3555,
+      "change_pct": 1.48
     },
     "ETHUSDT": {
-      "price": 1633.6801,
-      "change": 0.0,
-      "change_pct": 0.0
+      "price": 1634.8101,
+      "change": 40.2532,
+      "change_pct": 2.52
     },
     "ORBS": {
-      "price": 0.0054,
-      "change": 0.0,
-      "change_pct": 0.0
+      "price": 0.0055,
+      "change": 0.0001,
+      "change_pct": 1.85
     },
     "IAG": {
-      "price": 16.75,
-      "change": 0.0,
-      "change_pct": 0.0
+      "price": 16.81,
+      "change": 0.51,
+      "change_pct": 3.13
     },
     "IMG": {
-      "price": 23.49,
-      "change": -0.65,
-      "change_pct": -2.69
+      "price": 24.21,
+      "change": 0.72,
+      "change_pct": 3.07
     },
     "WLDUSDT": {
-      "price": 0.2584,
-      "change": 0.0,
-      "change_pct": 0.0
+      "price": 0.2351,
+      "change": -0.0236,
+      "change_pct": -9.12
     },
     "SAP": {
-      "price": 206.49,
-      "change": 0.0,
-      "change_pct": 0.0
+      "price": 206.45,
+      "change": -0.23,
+      "change_pct": -0.11
     },
     "NEM": {
-      "price": 106.37,
-      "change": 0.0,
-      "change_pct": 0.0
+      "price": 107.585,
+      "change": 2.815,
+      "change_pct": 2.69
     },
     "ABX": {
-      "price": 49.77,
-      "change": -0.67,
-      "change_pct": -1.33
+      "price": 51.1,
+      "change": 1.33,
+      "change_pct": 2.67
     },
     "GDX": {
-      "price": 75.25,
-      "change": 0.0,
-      "change_pct": 0.0
+      "price": 76.335,
+      "change": 2.255,
+      "change_pct": 3.04
     },
     "CCJ": {
-      "price": 66.29,
-      "change": 0.0,
-      "change_pct": 0.0
+      "price": 66.375,
+      "change": 0.895,
+      "change_pct": 1.37
     },
     "UEC": {
-      "price": 5.77,
-      "change": 0.0,
-      "change_pct": 0.0
+      "price": 5.5222,
+      "change": 0.0422,
+      "change_pct": 0.77
     }
   }
 }
