@@ -1,25 +1,25 @@
 {
-  "updated": "2026-12-30T21:05:55Z",
+  "updated": "2026-12-31T01:43:17Z",
   "prices": {
     "BTCUSDT": {
-      "price": 48211.6797,
-      "change": 178.6016,
-      "change_pct": 0.37
+      "price": 50739.2383,
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "ETHUSDT": {
-      "price": 1555.4399,
-      "change": 19.2085,
-      "change_pct": 1.25
+      "price": 1633.6801,
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "ORBS": {
       "price": 0.0054,
-      "change": 0.0001,
-      "change_pct": 1.87
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "IAG": {
-      "price": 16.29,
-      "change": -0.46,
-      "change_pct": -2.75
+      "price": 16.75,
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "IMG": {
       "price": 23.49,
@@ -27,19 +27,19 @@
       "change_pct": -2.69
     },
     "WLDUSDT": {
-      "price": 0.2448,
-      "change": 0.005,
-      "change_pct": 2.09
+      "price": 0.2584,
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "SAP": {
-      "price": 206.72,
-      "change": 0.23,
-      "change_pct": 0.11
+      "price": 206.49,
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "NEM": {
-      "price": 104.74,
-      "change": -1.63,
-      "change_pct": -1.53
+      "price": 106.37,
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "ABX": {
       "price": 49.77,
@@ -47,19 +47,19 @@
       "change_pct": -1.33
     },
     "GDX": {
-      "price": 74.1,
-      "change": -1.15,
-      "change_pct": -1.53
+      "price": 75.25,
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "CCJ": {
-      "price": 65.47,
-      "change": -0.82,
-      "change_pct": -1.24
+      "price": 66.29,
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "UEC": {
-      "price": 5.4902,
-      "change": -0.2798,
-      "change_pct": -4.85
+      "price": 5.77,
+      "change": 0.0,
+      "change_pct": 0.0
     }
   }
 }
