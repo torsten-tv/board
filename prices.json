@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-31T15:06:32Z",
+  "updated": "2026-12-31T21:24:38Z",
   "prices": {
     "BTCUSDT": {
-      "price": 50675.5586,
-      "change": 737.3555,
-      "change_pct": 1.48
+      "price": 49399.2891,
+      "change": -538.9141,
+      "change_pct": -1.08
     },
     "ETHUSDT": {
-      "price": 1634.8101,
-      "change": 40.2532,
-      "change_pct": 2.52
+      "price": 1593.51,
+      "change": -1.0469,
+      "change_pct": -0.07
     },
     "ORBS": {
       "price": 0.0055,
@@ -17,49 +17,49 @@
       "change_pct": 1.85
     },
     "IAG": {
-      "price": 16.81,
-      "change": 0.51,
-      "change_pct": 3.13
+      "price": 16.31,
+      "change": 0.01,
+      "change_pct": 0.06
     },
     "IMG": {
-      "price": 24.21,
-      "change": 0.72,
-      "change_pct": 3.07
+      "price": 23.58,
+      "change": 0.09,
+      "change_pct": 0.38
     },
     "WLDUSDT": {
-      "price": 0.2351,
-      "change": -0.0236,
-      "change_pct": -9.12
+      "price": 0.2254,
+      "change": -0.0333,
+      "change_pct": -12.87
     },
     "SAP": {
-      "price": 206.45,
-      "change": -0.23,
-      "change_pct": -0.11
+      "price": 205.24,
+      "change": -1.44,
+      "change_pct": -0.7
     },
     "NEM": {
-      "price": 107.585,
-      "change": 2.815,
-      "change_pct": 2.69
+      "price": 105.95,
+      "change": 1.18,
+      "change_pct": 1.13
     },
     "ABX": {
-      "price": 51.1,
-      "change": 1.33,
-      "change_pct": 2.67
+      "price": 50.43,
+      "change": 0.66,
+      "change_pct": 1.33
     },
     "GDX": {
-      "price": 76.335,
-      "change": 2.255,
-      "change_pct": 3.04
+      "price": 75.06,
+      "change": 0.98,
+      "change_pct": 1.32
     },
     "CCJ": {
-      "price": 66.375,
-      "change": 0.895,
-      "change_pct": 1.37
+      "price": 65.91,
+      "change": 0.43,
+      "change_pct": 0.66
     },
     "UEC": {
-      "price": 5.5222,
-      "change": 0.0422,
-      "change_pct": 0.77
+      "price": 5.55,
+      "change": 0.07,
+      "change_pct": 1.28
     }
   }
 }
