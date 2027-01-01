@@ -1,15 +1,15 @@
 {
-  "updated": "2027-01-01T15:38:59Z",
+  "updated": "2027-01-01T21:50:22Z",
   "prices": {
     "BTCUSDT": {
-      "price": 48876.4492,
-      "change": -446.7383,
-      "change_pct": -0.91
+      "price": 47537.4688,
+      "change": -1785.7188,
+      "change_pct": -3.62
     },
     "ETHUSDT": {
-      "price": 1612.08,
-      "change": 14.4706,
-      "change_pct": 0.91
+      "price": 1562.1,
+      "change": -35.5094,
+      "change_pct": -2.22
     },
     "ORBS": {
       "price": 0.0054,
@@ -27,9 +27,9 @@
       "change_pct": 0.38
     },
     "WLDUSDT": {
-      "price": 0.2344,
-      "change": 0.0084,
-      "change_pct": 3.72
+      "price": 0.2196,
+      "change": -0.0064,
+      "change_pct": -2.83
     },
     "SAP": {
       "price": 205.24,
